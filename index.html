@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#E8DED6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>90 Dias no Foco</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icone.png">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="tela"></main>
+<dialog id="nova">
+  <form method="dialog" id="form">
+    <h2>Adicionar</h2>
+    <input id="titulo" placeholder="Tarefa ou ideia" maxlength="120" required aria-label="Título">
+    <label>Dia (vazio vai para Guardadas)<input type="date" id="data"></label>
+    <label class="linha"><input type="checkbox" id="pri"> Prioridade do dia</label>
+    <p id="aviso" role="alert"></p>
+    <button class="principal" value="ok">Salvar</button>
+    <button value="cancelar" formnovalidate>Cancelar</button>
+  </form>
+</dialog>
+<dialog id="dificil">
+  <form method="dialog">
+    <h2>O mínimo de hoje</h2>
+    <ul><li>Um salmo, uma oração curta ou 5 min de áudio</li><li>10 min de caminhada ou alongamento, se fizer bem</li><li>Uma refeição simples, sem pular para compensar</li><li>Deixar pronto o que amanhã exige</li><li>Deitar no horário</li></ul>
+    <p>Doente ou com mal-estar: descanse, hidrate-se e procure orientação médica.</p>
+    <button class="principal">Fechar</button>
+  </form>
+</dialog>
+<script src="dados.js"></script>
+<script src="hoje.js"></script>
+</body>
+</html>
