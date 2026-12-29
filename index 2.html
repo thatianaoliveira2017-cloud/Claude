@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#E8DED6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>90 Dias no Foco</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icone.png">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="tela"></main>
+<nav id="abas"></nav>
+<dialog id="nova">
+  <form method="dialog" id="form">
+    <h2 id="tituloForm">Adicionar</h2>
+    <select id="tipo" aria-label="Tipo"><option value="tarefa">Tarefa ou ideia</option><option value="comp">Compromisso</option></select>
+    <input id="titulo" placeholder="O que é?" maxlength="120" required aria-label="Título">
+    <label>Dia (tarefa sem dia vai para a caixa de entrada)<input type="date" id="data"></label>
+    <label class="linha so-tarefa"><input type="checkbox" id="pri"> Prioridade do dia</label>
+    <label class="so-comp">Hora<input type="time" id="hora"></label>
+    <label class="so-comp">Duração<select id="dur"><option value="30">30 min</option><option value="60" selected>1 hora</option><option value="90">1h30</option><option value="120">2 horas</option></select></label>
+    <label class="so-comp">Repetir<select id="rep"><option value="">Não repete</option><option value="diaria">Todo dia</option><option value="semanal">Toda semana</option><option value="quinzenal">A cada 15 dias</option></select></label>
+    <p id="aviso" role="alert"></p>
+    <button class="principal" value="ok">Salvar</button>
+    <button value="cancelar" formnovalidate>Cancelar</button>
+  </form>
+</dialog>
+<dialog id="dificil">
+  <form method="dialog">
+    <h2>O mínimo de hoje</h2>
+    <ul><li>Um salmo, uma oração curta ou 5 min de áudio</li><li>10 min de caminhada ou alongamento, se fizer bem</li><li>Uma refeição simples, sem pular para compensar</li><li>Deixar pronto o que amanhã exige</li><li>Deitar no horário</li></ul>
+    <p>Doente ou com mal-estar: descanse, hidrate-se e procure orientação médica.</p>
+    <button class="principal">Fechar</button>
+  </form>
+</dialog>
+<script src="dados.js"></script>
+<script src="hoje.js"></script>
+<script src="planejar.js"></script>
+<script src="revisao.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
